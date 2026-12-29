@@ -188,7 +188,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mb-space-lg rounded-lg border border-primary-container bg-surface p-space-md">
+        {/* <div className="mb-space-lg rounded-lg border border-primary-container bg-surface p-space-md">
           <div className="flex items-start gap-space-sm">
             <Info aria-hidden="true" size={20} className="mt-0.5 shrink-0 text-black" />
             <p className="text-body-sm text-on-surface-variant">
@@ -198,7 +198,7 @@ export default function Footer() {
               healthcare guidance.
             </p>
           </div>
-        </div>
+        </div> */}
 
         <div className="flex flex-col items-center justify-between gap-2 border-t border-gray-400 pt-space-md text-center text-label-sm text-on-surface-variant sm:flex-row sm:text-left">
           <p>© 2026 ZenAvian Healthcare. All rights reserved.</p>

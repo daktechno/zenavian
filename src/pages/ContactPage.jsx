@@ -11,7 +11,7 @@ export default function ContactPage() {
         description="Reach our scientific advisory desk, institutional sales coordinators or logistics team by email, phone or WhatsApp."
       />
       <Contact />
-      <MapSection />
+      {/* <MapSection /> */}
     </>
   )
 }

@@ -32,10 +32,10 @@ export default function MobileNavigation({ id, open, onNavigate }) {
           ))}
         </ul>
         <div className="mt-space-md grid gap-space-sm sm:grid-cols-2">
-          <Button href={`${ROUTES.products}#catalogue`} variant="outline" icon={Download} onClick={onNavigate} iconClassName="text-primary">
+          <Button href={`${ROUTES.products}#catalogue`} variant="outline" icon={Download} onClick={onNavigate} iconClassName="text-primary" className="text-plum-dark">
             Catalogue (PDF)
           </Button>
-          <Button href={ROUTES.distributor} icon={ArrowRight} iconPosition="right" iconClassName="text-primary-container" onClick={onNavigate}>
+          <Button href={ROUTES.distributor} icon={ArrowRight} iconPosition="right" iconClassName="text-primary-container" onClick={onNavigate} >
             Distributor Enquiry
           </Button>
         </div>

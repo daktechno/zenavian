@@ -144,7 +144,7 @@ export default function HomePage() {
       <Hero />
       <FocusAreas />
       <WhyChoose />
-      <FeaturedProducts />
+      {/* <FeaturedProducts /> */}
       <CtaBanner
         title="Partner With ZenAvian Healthcare"
         text="Apply for distribution, request our catalogue, or talk to our team about poultry healthcare products."

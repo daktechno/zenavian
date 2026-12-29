@@ -72,7 +72,7 @@ export default function About() {
 
           <div className="min-w-0 lg:col-span-5">
             <div data-reveal className="relative overflow-hidden rounded-xl border border-primary-container/30 bg-surface-container-lowest p-space-md shadow-xl sm:p-space-lg">
-              <div className="mb-space-md flex items-center gap-space-md">
+              {/* <div className="mb-space-md flex items-center gap-space-md">
                 <RemoteImage
                   src={siteImages.sharma}
                   alt="Dr. P. Sharma, Chief Scientific Advisor"
@@ -86,7 +86,7 @@ export default function About() {
                   <p className="text-label-sm font-semibold text-primary">BVSc &amp; AH, MVSc (Avian Pathology)</p>
                   <p className="text-body-sm text-on-surface-variant">Chief Scientific Advisor • Avian Health Directorate</p>
                 </div>
-              </div>
+              </div> */}
               <blockquote className="mb-space-md rounded-lg border border-primary-container/20 bg-surface-container-low p-space-md text-body-sm leading-relaxed text-on-surface-variant">
                 “Modern poultry health cannot rely on guesswork. Every formulation from ZenAvian incorporates rigorous
                 bioavailability metrics, water pH compatibility profiles, and validated therapeutic indexes to empower

@@ -3,9 +3,9 @@ import { Link } from 'react-router-dom'
 import { Mail, Phone, MapPin, MessageCircle, ArrowRight } from 'lucide-react'
 import ContactCard from '../components/cards/ContactCard'
 import Button from '../components/common/Button'
+import DistributorEnquiryForm from '../components/forms/DistributorEnquiryForm'
 import { contactInfo } from '../data/contactInfo'
 import { locations } from '../data/locations'
-import { ROUTES } from '../data/navigation'
 import { useScrollReveal } from '../hooks/useGSAPAnimations'
 import { WHATSAPP_MESSAGES, buildWhatsAppUrl } from '../utils/constants'
 
@@ -57,10 +57,19 @@ export default function Contact() {
             <div data-reveal className="rounded-2xl border border-primary-container/30 bg-surface-container-low p-space-lg shadow-sm">
               <h3 className="mb-space-xs text-headline-sm text-on-surface">Fastest Way to Reach Us</h3>
               <p className="mb-space-md text-body-md text-on-surface-variant">Message our team on WhatsApp for product, veterinary and business queries.</p>
-              <div className="flex flex-col gap-space-sm">
-                <Button href={buildWhatsAppUrl(WHATSAPP_MESSAGES.general)} icon={MessageCircle} iconClassName="text-primary-container">WhatsApp Our Team</Button>
-                <Button href={ROUTES.distributor} variant="outline" icon={ArrowRight} iconPosition="right" iconClassName="text-primary">Distributor Enquiry</Button>
-              </div>
+              <Button href={buildWhatsAppUrl(WHATSAPP_MESSAGES.general)} icon={MessageCircle} iconClassName="text-primary-container">
+                WhatsApp Our Team
+              </Button>
+            </div>
+
+            <div data-reveal className="mt-space-lg rounded-2xl border border-primary-container/30 bg-white p-space-md shadow-sm sm:p-space-lg">
+              <h3 className="mb-space-xs text-headline-sm text-on-surface">
+                Distributor &amp; Institutional Enquiry Form
+              </h3>
+              <p className="mb-space-md text-body-sm leading-relaxed text-on-surface-variant">
+                Share your business details and our team will get in touch about distribution opportunities.
+              </p>
+              <DistributorEnquiryForm />
             </div>
           </div>
         </div>

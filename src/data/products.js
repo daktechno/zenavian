@@ -198,7 +198,7 @@ export const products = [
     audience: 'Commercial Poultry (Broilers & Layers)',
     subtitle: 'Coccidiosis Management',
     badge: 'Batch Verified',
-    image: '/images/products/cox-zen.webp',
+    image: '/images/products/CoxZen.png',
     imageAlt:
       'COX ZEN veterinary anticoccidial oral suspension, 100 ml amber glass bottle with white cap on a laboratory bench with a graduated cylinder and syringe',
     description:
@@ -244,6 +244,12 @@ export const products = [
           title: 'Ballooned & Congested Intestinal Tract',
           caption: 'Visible serosal congestion and thickening along the mid-intestinal tract affecting nutrient absorption and FCR.',
         },
+        {
+          image: '/images/pathology/pulmo-zen-trachea.png',
+          condition: 'Upper Respiratory Distress',
+          title: 'Tracheal Mucosal Congestion & Hemorrhage',
+          caption: 'Necropsy finding showing severe tracheal inflammation, mucoid exudate, and luminal hemorrhage associated with acute airway distress.',
+        },
       ],
     },
   },
@@ -258,7 +264,7 @@ export const products = [
     audience: 'Commercial Poultry',
     subtitle: 'Respiratory Health',
     badge: 'Avian Airway Tested',
-    image: '/images/products/pulmo-zen.webp',
+    image: '/images/products/PulmoZen.png',
     imageAlt:
       'PULMO ZEN veterinary respiratory healthcare oral solution bottle with teal lung-icon label beside a glass beaker and pipette in a laboratory',
     description:
@@ -285,14 +291,14 @@ export const products = [
       intro:
         'Respiratory challenges, whether acute or linked to the farm environment, are a common concern in commercial poultry. PULMO ZEN is positioned by ZenAvian Healthcare as a poultry respiratory-health solution to support bronchial comfort.',
       useCases: ['Commercial poultry flocks', 'Seasonal or environmental respiratory challenges'],
-      clinicalCases: [
-        {
-          image: '/images/pathology/pulmo-zen-trachea.png',
-          condition: 'Upper Respiratory Distress',
-          title: 'Tracheal Mucosal Congestion & Hemorrhage',
-          caption: 'Necropsy finding showing severe tracheal inflammation, mucoid exudate, and luminal hemorrhage associated with acute airway distress.',
-        },
-      ],
+      // clinicalCases: [
+      //   {
+      //     image: '/images/pathology/pulmo-zen-trachea.png',
+      //     condition: 'Upper Respiratory Distress',
+      //     title: 'Tracheal Mucosal Congestion & Hemorrhage',
+      //     caption: 'Necropsy finding showing severe tracheal inflammation, mucoid exudate, and luminal hemorrhage associated with acute airway distress.',
+      //   },
+      // ],
     },
   },
   {
@@ -306,7 +312,7 @@ export const products = [
     audience: 'Commercial Poultry',
     subtitle: 'CRD & Coryza Support',
     badge: 'High Dissolution',
-    image: '/images/products/bact-t-drop.webp',
+    image: '/images/products/Bact-T-Drop.png',
     imageAlt:
       'BACT-T DROP veterinary oral solution dropper bottle on a stainless steel diagnostic workstation with a microscope and monitor in the background',
     description:
@@ -347,7 +353,7 @@ export const products = [
     audience: 'Commercial Poultry',
     subtitle: 'E. coli & Bacterial Disease Support',
     badge: 'Potency Certified',
-    image: '/images/products/allbact-z.webp',
+    image: '/images/products/Allbact-Z.png',
     imageAlt:
       'ALLBACT-Z veterinary antibiotic suspension, 100 ml amber bottle with white, orange and blue label on a clean laboratory counter',
     description:

@@ -1,5 +1,5 @@
 export const SITE_NAME = 'ZenAvian Healthcare'
-export const EMAIL = 'info@zenavianhealth.com'
+export const EMAIL = 'info@zenavian.com'
 export const WHATSAPP_NUMBER = '919820045678'
 export const WHATSAPP_DISPLAY = '+91 98200 45678'
 export const PHONE_SECONDARY_DISPLAY = '+91 40 2345 6789'
