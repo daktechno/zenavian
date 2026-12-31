@@ -25,22 +25,22 @@ export default function ProductsPage() {
         accent="Poultry Healthcare Solutions."
         description="Explore ZenAvian Healthcare formulations for coccidiosis management, respiratory health and bacterial challenges in commercial poultry."
         aside={
-          <div className="rounded-2xl border border-outline-variant bg-white p-space-lg shadow-sm">
-            <div className="text-headline-lg font-bold text-primary">{products.length}</div>
-            <div className="text-label-md font-semibold text-on-surface">Focused formulations</div>
-            <p className="mt-1 text-body-sm text-on-surface-variant">Anticoccidial, respiratory and antibacterial poultry healthcare.</p>
+          <div className="rounded-2xl border border-border-subtle bg-white p-space-lg shadow-sm">
+            <div className="text-headline-lg font-bold text-purple-violet">{products.length}</div>
+            <div className="text-label-md font-semibold text-purple-plum">Focused formulations</div>
+            <p className="mt-1 text-body-sm text-text-body">Anticoccidial, respiratory and antibacterial poultry healthcare.</p>
           </div>
         }
       />
 
-      <section ref={scope} className="w-full bg-white pb-space-xl" aria-labelledby="catalog-title">
+      <section ref={scope} className="w-full bg-alabaster pb-space-xl" aria-labelledby="catalog-title">
         <div className="container-page">
           <h2 id="catalog-title" className="sr-only">Product catalogue</h2>
           <div role="group" aria-label="Filter products by category" className="mb-space-lg flex flex-wrap gap-space-xs">
             {productFilters.map((f) => (
               <button key={f} type="button" aria-pressed={filter === f} onClick={() => setFilter(f)}
-                className={`min-h-11 rounded-lg border px-space-md text-label-md transition-colors ${
-                  filter === f ? 'border-plum-dark bg-plum-dark font-semibold text-white' : 'border-outline-variant bg-white text-on-surface-variant hover:bg-surface-container'
+                className={`min-h-11 rounded-lg border px-space-md text-label-md transition-colors focus-visible:outline-purple-violet ${
+                  filter === f ? 'border-purple-violet bg-purple-violet font-semibold text-white' : 'border-border-subtle bg-white text-text-body hover:border-purple-violet hover:bg-purple-tint hover:text-purple-violet active:bg-border-subtle'
                 }`}>
                 {f}
               </button>
@@ -53,14 +53,14 @@ export default function ProductsPage() {
         </div>
       </section>
 
-      <section className="w-full bg-surface-container-lowest section-y" aria-labelledby="index-title">
+      <section className="w-full bg-white section-y" aria-labelledby="index-title">
         <div className="container-page">
           <SectionHeading id="index-title" eyebrow="Overview" title="Product Index"
             description="A quick comparison of category, audience and positioning. Composition, dosage and withdrawal period are as approved on each product label." />
-          <div className="overflow-x-auto rounded-2xl border border-outline-variant bg-white shadow-sm">
+          <div className="overflow-x-auto rounded-2xl border border-border-subtle bg-white shadow-sm">
             <table className="w-full min-w-[640px] text-left text-body-sm">
               <caption className="sr-only">ZenAvian Healthcare product index</caption>
-              <thead className="bg-surface-container text-label-md text-plum-dark">
+              <thead className="bg-purple-tint text-label-md text-purple-plum">
                 <tr>
                   <th scope="col" className="p-space-md">Product</th>
                   <th scope="col" className="p-space-md">Category</th>
@@ -68,15 +68,15 @@ export default function ProductsPage() {
                   <th scope="col" className="p-space-md">Audience</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-outline-variant/60">
+              <tbody className="divide-y divide-border-subtle">
                 {products.map((p) => (
                   <tr key={p.id}>
-                    <th scope="row" className="p-space-md font-bold text-on-surface">
-                      <Link to={p.path} className="inline-flex min-h-11 items-center text-plum-dark hover:text-primary hover:underline"><ProductName name={p.name} trademark={p.trademark} /></Link>
+                    <th scope="row" className="p-space-md font-bold text-purple-plum">
+                      <Link to={p.path} className="inline-flex min-h-11 items-center text-purple-plum hover:text-purple-violet active:text-purple-plum hover:underline"><ProductName name={p.name} trademark={p.trademark} /></Link>
                     </th>
-                    <td className="p-space-md text-on-surface-variant">{p.category}</td>
-                    <td className="p-space-md text-on-surface-variant">{p.subtitle}</td>
-                    <td className="p-space-md text-on-surface-variant">{p.audience}</td>
+                    <td className="p-space-md text-text-body">{p.category}</td>
+                    <td className="p-space-md text-text-body">{p.subtitle}</td>
+                    <td className="p-space-md text-text-body">{p.audience}</td>
                   </tr>
                 ))}
               </tbody>
@@ -91,8 +91,8 @@ export default function ProductsPage() {
         title="Need Technical Details or Bulk Supply?"
         text="Talk to our team about specification sheets, dosage guidance and distribution."
         actions={[
-          { label: 'Contact Our Team', href: ROUTES.contact, icon: ArrowRight, iconPosition: 'right', variant: 'tonal', iconClassName: 'text-primary' },
-          { label: 'WhatsApp Query', href: buildWhatsAppUrl(WHATSAPP_MESSAGES.general), icon: MessageCircle, variant: 'outline', iconClassName: 'text-primary' },
+          { label: 'Contact Our Team', href: ROUTES.contact, icon: ArrowRight, iconPosition: 'right' },
+          { label: 'WhatsApp Query', href: buildWhatsAppUrl(WHATSAPP_MESSAGES.general), icon: MessageCircle },
         ]}
       />
     </>

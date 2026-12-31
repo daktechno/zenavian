@@ -8,7 +8,7 @@ import Seo from '../seo/Seo'
 export default function PageLayout({ path, notFound = false, children }) {
   return (
     <>
-      <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-plum-dark focus:px-4 focus:py-2 focus:text-white">
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-purple-plum focus:px-4 focus:py-2 focus:text-white focus:outline-purple-lilac">
         Skip to main content
       </a>
       <Seo path={path} notFound={notFound} />

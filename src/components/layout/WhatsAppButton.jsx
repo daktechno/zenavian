@@ -10,10 +10,10 @@ export default function WhatsAppButton() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`${label} on WhatsApp`}
-        className="group relative flex size-12 items-center justify-center rounded-pill sm:size-14 bg-plum-dark text-white shadow-xl transition-all duration-200 hover:scale-105 hover:ring-4 hover:ring-primary-container focus-visible:ring-4 focus-visible:ring-primary-container"
+        className="group relative flex size-12 items-center justify-center rounded-pill bg-green-emerald text-white shadow-xl transition-all duration-200 hover:scale-105 hover:bg-green-emerald-hover active:bg-green-badge hover:ring-4 hover:ring-green-tint focus-visible:ring-4 focus-visible:ring-green-tint sm:size-14"
       >
-        <MessageCircle aria-hidden="true" size={26} className="text-primary-container" />
-        <span className="pointer-events-none absolute right-16 hidden whitespace-nowrap rounded-lg border border-primary-container/30 bg-plum-deep px-space-md py-space-xs text-label-sm text-white opacity-0 shadow-lg transition-opacity duration-150 group-hover:opacity-100 group-focus-visible:opacity-100 md:block">
+        <MessageCircle aria-hidden="true" size={26} className="text-white" />
+        <span className="pointer-events-none absolute right-16 hidden whitespace-nowrap rounded-lg border border-purple-glow bg-purple-midnight px-space-md py-space-xs text-label-sm text-text-light opacity-0 shadow-lg transition-opacity duration-150 group-hover:opacity-100 group-focus-visible:opacity-100 md:block">
           {label}
         </span>
       </a>

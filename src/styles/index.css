@@ -2,72 +2,70 @@
 @import "./animations.css";
 
 @theme {
-  /* Brand + Material-style colour tokens (from the original design) */
-  /* --color-plum-dark: #2d122d;
-  --color-plum-deep: #3c193c;
-  --color-surface-tint: #755377;
-  --color-primary: #755377;
-  --color-on-primary: #ffffff;
-  --color-primary-container: #dab1da;
-  --color-on-primary-container: #4a2a4c;
-  --color-primary-fixed: #ffd6fe;
-  --color-primary-fixed-dim: #e3b9e3;
-  --color-secondary: #765373;
-  --color-secondary-container: #ffd2f8;
-  --color-on-secondary-container: #7a5777; */
-  /* --color-tertiary: #006c4a;
-  --color-tertiary-container: #5fd3a1;
-  --color-on-tertiary-container: #00593c;
-  --color-error: #ba1a1a;
-  --color-error-container: #ffdad6;
-  --color-on-error-container: #93000a; */
-  
-  --color-plum-dark: #2d122d;          /* Main brand purple (Buttons, highlights) */
-  --color-plum-medium: #755377;          /* Main brand purple (Buttons, highlights) */
-  --color-plum-deep: #624364;          /* Hover state ke liye halka sa deeper shade */
-  --color-surface-tint: #755377;
-  --color-primary: #755377;
-  --color-on-primary: #ffffff;
-  --color-primary-container: #ebd7ec;  /* Soft lavender tint */
-  --color-on-primary-container: #4a2a4c;
-  --color-primary-fixed: #f3e3f4;
-  --color-primary-fixed-dim: #e0c4e1;
-  --color-secondary: #755377;          /* Secondary ko bhi primary purple ke barabar rakha hai */
-  --color-secondary-container: #f5e6f5;
-  --color-on-secondary-container: #5c3e5e;
-  --color-tertiary: #755377;           /* Green (#006c4a) hatakar single purple rakha hai */
-  --color-tertiary-container: #ebd7ec;
-  --color-on-tertiary-container: #4a2a4c;
+  /* Biotech + Poultry Healthcare palette */
+  --color-purple-darkest: #0E0616;
+  --color-purple-midnight: #160A21;
+  --color-purple-plum: #2D143B;
+  --color-purple-violet: #723299;
+  --color-purple-lilac: #C792EA;
+  --color-purple-tint: #F3EDF7;
+  --color-purple-glow: #3B1A54;
+  --color-purple-card: #221033;
+  --color-cta-secondary: #221033;
+  --color-hero-sub: #F3EDF7;
+
+  --color-green-emerald: #1B7A56;
+  --color-green-mint: #2CEAA3;
+  --color-green-tint: #E6F4EA;
+  --color-green-badge: #133A2C;
+  /* Hover shades mixed from approved colours only */
+  --color-green-emerald-hover: color-mix(in srgb, #1B7A56 60%, #133A2C);
+  --color-green-mint-hover: color-mix(in srgb, #2CEAA3 85%, #1B7A56);
+
+  --color-alabaster: #F8F9FA;
+  --color-border-subtle: #E5E0EC;
+  --color-text-dark: #1E242B;
+  --color-text-muted: #52606D;
+  --color-text-body: #3A434E;
+  --color-text-light: #F3EDF7;
+  --color-input-border: #CBD2D9;
+  --color-muted-gray: #9AA5B1;
+  --color-footer-muted: #7E6E8F;
+  --color-footer-link: #B8A6C9;
+
+  /* Semantic tokens already used by components */
+  --color-plum-dark: #2D143B;
+  --color-plum-medium: #723299;
+  --color-plum-deep: #160A21;
+  --color-surface-tint: #723299;
+  --color-primary: #723299;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #F3EDF7;
+  --color-on-primary-container: #2D143B;
+  --color-primary-fixed: #C792EA;
+  --color-primary-fixed-dim: #B8A6C9;
+  --color-secondary: #1B7A56;
+  --color-secondary-container: #E6F4EA;
+  --color-on-secondary-container: #1B7A56;
+  --color-tertiary: #1B7A56;
+  --color-tertiary-container: #E6F4EA;
+  --color-on-tertiary-container: #133A2C;
   --color-error: #ba1a1a;
   --color-error-container: #ffdad6;
   --color-on-error-container: #93000a;
-  
-  /* --color-background: #fff7fb;
-  --color-on-background: #221825;
-  --color-surface: #fff7fb;
-  --color-surface-container-lowest: #ffffff;
-  --color-surface-container-low: #ffeffe;
-  --color-surface-container: #fbe8fa;
-  --color-surface-container-high: #f5e3f5;
-  --color-surface-container-highest: #efddef;
-  --color-on-surface: #221825;
-  --color-on-surface-variant: #4d444b;
-  --color-outline: #7e747c;
-  --color-outline-variant: #cfc3cc; */
 
-  /* Light Lavender-White Surfaces (Header & Footer matching) */
-  --color-background: #fcf8fc;
-  --color-on-background: #2b212c;
-  --color-surface: #fcf8fc;            /* Header background */
-  --color-surface-container-lowest: #ffffff;
-  --color-surface-container-low: #f9f2f9;
-  --color-surface-container: #f4e8f4;
-  --color-surface-container-high: #ede0ed;
-  --color-surface-container-highest: #e5d5e5;
-  --color-on-surface: #2b212c;
-  --color-on-surface-variant: #574a58;
-  --color-outline: #857686;
-  --color-outline-variant: #dfd1e0;
+  --color-background: #FFFFFF;
+  --color-on-background: #1E242B;
+  --color-surface: #FFFFFF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F8F9FA;
+  --color-surface-container: #F3EDF7;
+  --color-surface-container-high: #F3EDF7;
+  --color-surface-container-highest: #E5E0EC;
+  --color-on-surface: #2D143B;
+  --color-on-surface-variant: #3A434E;
+  --color-outline: #9AA5B1;
+  --color-outline-variant: #E5E0EC;
 
   /* Spacing tokens */
   --spacing-space-xs: 0.25rem;
@@ -141,8 +139,8 @@
   body {
     margin: 0;
     font-family: var(--font-sans);
-    color: var(--color-on-surface);
-    background: #fff;
+    color: var(--color-text-dark);
+    background: var(--color-background);
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
   }
@@ -150,6 +148,9 @@
   :focus-visible {
     outline: 2px solid var(--color-primary);
     outline-offset: 2px;
+  }
+  :is(.bg-purple-midnight, .bg-purple-darkest, .bg-purple-plum, .bg-purple-glow, .bg-purple-card) :focus-visible {
+    outline-color: var(--color-purple-lilac);
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -164,13 +165,27 @@
     @apply py-12 lg:py-24;
   }
   .btn-primary {
-    @apply inline-flex min-h-11 items-center justify-center gap-space-xs rounded-lg bg-plum-dark px-6 py-3 text-label-md font-semibold text-white shadow-md transition-all hover:bg-plum-deep hover:ring-2 hover:ring-primary-container;
+    @apply inline-flex min-h-11 items-center justify-center gap-space-xs rounded-lg bg-green-emerald px-6 py-3 text-label-md font-semibold text-white shadow-md transition-all hover:bg-green-emerald-hover active:bg-green-badge focus-visible:outline-purple-violet disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:bg-green-emerald;
   }
+.btn-mint {
+  @apply inline-flex min-h-11 items-center justify-center gap-space-xs rounded-lg bg-green-mint px-6 py-3 text-label-md font-semibold text-purple-midnight shadow-md transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-green-mint-hover hover:shadow-[0_0_24px_-4px_var(--color-green-mint)] active:translate-y-0 active:bg-green-mint-hover active:shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-mint disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0 disabled:hover:bg-green-mint disabled:hover:shadow-md;
+}
+.btn-hero {
+  @apply inline-flex min-h-11 items-center justify-center gap-space-xs rounded-lg border border-purple-lilac/40 bg-purple-lilac/10 px-5 py-3 text-label-md font-semibold text-white backdrop-blur-sm transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-purple-lilac hover:bg-purple-violet hover:shadow-[0_0_20px_-4px_var(--color-purple-lilac)] active:translate-y-0 active:bg-purple-plum active:shadow-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-lilac disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0 disabled:hover:border-purple-lilac/40 disabled:hover:bg-purple-lilac/10 disabled:hover:shadow-none;
+}
   .btn-tonal {
-    @apply inline-flex min-h-11 items-center justify-center gap-space-xs rounded-lg border border-primary-container/40 bg-surface-container px-6 py-3 text-label-md font-semibold text-plum-dark transition-all hover:bg-surface-container-high;
+    @apply inline-flex min-h-11 items-center justify-center gap-space-xs rounded-lg border border-border-subtle bg-purple-tint px-6 py-3 text-label-md font-semibold text-purple-plum transition-all hover:bg-white active:bg-border-subtle focus-visible:outline-purple-violet disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:bg-purple-tint;
   }
   .btn-outline {
-    @apply inline-flex min-h-11 items-center justify-center gap-space-xs rounded-lg border border-outline-variant bg-surface-container-lowest px-5 py-3 text-label-md font-semibold text-primary shadow-sm transition-all hover:bg-surface-container;
+    @apply inline-flex min-h-11 items-center justify-center gap-space-xs rounded-lg border border-purple-violet bg-white px-5 py-3 text-label-md font-semibold text-purple-violet shadow-sm transition-all hover:bg-purple-violet hover:text-white active:border-purple-plum active:bg-purple-plum active:text-white focus-visible:outline-purple-violet disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:bg-white disabled:hover:text-purple-violet;
+  }
+  .btn-health {
+    @apply inline-flex min-h-11 items-center justify-center gap-space-xs rounded-lg border border-green-emerald bg-transparent px-5 py-3 text-label-md font-semibold text-green-emerald transition-all hover:bg-green-emerald hover:text-white active:bg-green-emerald-hover active:text-white focus-visible:outline-purple-violet disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:bg-transparent disabled:hover:text-green-emerald;
+  }
+  .callout-biotech {
+    border: 1px solid var(--color-border-subtle);
+    border-left: 4px solid var(--color-purple-violet);
+    background: var(--color-background);
   }
 }
 
@@ -182,6 +197,6 @@
     background-repeat: no-repeat;
     background-position: right 0.75rem center;
     background-size: 1rem;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237e747c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23723299' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
   }
 }

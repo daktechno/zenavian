@@ -1,5 +1,5 @@
 const controlBase =
-  'w-full rounded-sm border bg-surface-container-lowest px-3 text-body-md text-on-surface shadow-sm focus:outline-none focus:ring-2 focus:ring-primary-container'
+  'w-full rounded-sm border bg-white px-3 text-body-md text-text-dark shadow-sm placeholder:text-text-muted focus:outline-none focus:ring-2 disabled:cursor-not-allowed disabled:bg-alabaster disabled:text-text-muted disabled:opacity-75'
 
 /** Label + control + error message wrapper. Renders input, select or textarea. */
 export default function FormField({ id, label, required, error, as = 'input', options, className = '', ...props }) {
@@ -10,7 +10,7 @@ export default function FormField({ id, label, required, error, as = 'input', op
     'aria-invalid': error ? 'true' : undefined,
     'aria-describedby': error ? errorId : undefined,
     'aria-required': required ? 'true' : undefined,
-    className: `${controlBase} ${error ? 'border-error' : 'border-outline-variant'} ${className}`,
+    className: `${controlBase} ${error ? 'border-error focus:border-error focus:ring-error/30' : 'border-input-border focus:border-purple-violet focus:ring-purple-violet/30'} ${className}`,
     ...props,
   }
 
@@ -29,7 +29,7 @@ export default function FormField({ id, label, required, error, as = 'input', op
 
   return (
     <div className="min-w-0">
-      <label htmlFor={id} className="mb-1 block text-label-sm text-on-surface">
+      <label htmlFor={id} className="mb-1 block text-label-sm text-purple-plum">
         {label}
         {required && <span aria-hidden="true"> *</span>}
       </label>

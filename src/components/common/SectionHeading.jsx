@@ -25,17 +25,17 @@ export default function SectionHeading({
     >
       <div className="min-w-0">
         {eyebrow && (
-          <div className="mb-space-xs text-label-sm font-semibold uppercase tracking-wider text-primary">
+          <div className="mb-space-xs text-label-sm font-semibold uppercase tracking-wider text-purple-violet">
             {eyebrow}
           </div>
         )}
-        <h2 id={id} className="text-headline-lg text-on-surface [text-wrap:balance]">
+        <h2 id={id} className="text-headline-lg text-purple-plum [text-wrap:balance]">
           {title}
         </h2>
       </div>
       {description && (
         <p
-          className={`text-on-surface-variant ${
+          className={`text-text-body ${
             split ? 'max-w-md text-body-md' : 'mt-space-sm text-body-lg'
           } ${center ? 'leading-relaxed' : ''}`}
         >

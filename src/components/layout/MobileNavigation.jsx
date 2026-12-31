@@ -8,7 +8,7 @@ export default function MobileNavigation({ id, open, onNavigate }) {
     <div
       id={id}
       hidden={!open}
-      className="absolute inset-x-0 top-full max-h-[calc(100dvh-7.25rem)] overflow-y-auto overscroll-contain border-b border-outline-variant/40 bg-surface shadow-lg xl:hidden"
+      className="absolute inset-x-0 top-full max-h-[calc(100dvh-7.25rem)] overflow-y-auto overscroll-contain border-b border-border-subtle bg-white shadow-lg xl:hidden"
     >
       <nav aria-label="Mobile" className="container-page py-space-md">
         <ul className="flex flex-col gap-1">
@@ -19,10 +19,10 @@ export default function MobileNavigation({ id, open, onNavigate }) {
                 end={item.end}
                 onClick={onNavigate}
                 className={({ isActive }) =>
-                  `flex min-h-12 items-center rounded-lg border px-space-md text-title transition-colors ${
+                  `flex min-h-12 items-center rounded-lg border px-space-md text-title transition-colors focus-visible:outline-purple-violet ${
                     isActive
-                      ? 'border-primary-container/40 bg-surface-container font-semibold text-plum-dark'
-                      : 'border-transparent text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface'
+                      ? 'border-transparent bg-purple-tint font-semibold text-purple-violet'
+                      : 'border-transparent text-purple-plum hover:bg-purple-tint hover:text-purple-violet active:bg-border-subtle'
                   }`
                 }
               >
@@ -32,10 +32,10 @@ export default function MobileNavigation({ id, open, onNavigate }) {
           ))}
         </ul>
         <div className="mt-space-md grid gap-space-sm sm:grid-cols-2">
-          <Button href={`${ROUTES.products}#catalogue`} variant="outline" icon={Download} onClick={onNavigate} iconClassName="text-primary" className="text-plum-dark">
+          <Button href={`${ROUTES.products}#catalogue`} variant="primary" icon={Download} onClick={onNavigate} iconClassName="text-white">
             Catalogue (PDF)
           </Button>
-          <Button href={ROUTES.distributor} icon={ArrowRight} iconPosition="right" iconClassName="text-primary-container" onClick={onNavigate} >
+          <Button href={ROUTES.distributor} variant="outline" icon={ArrowRight} iconPosition="right" onClick={onNavigate}>
             Distributor Enquiry
           </Button>
         </div>

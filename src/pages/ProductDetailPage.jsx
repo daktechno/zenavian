@@ -50,7 +50,7 @@
 //                 {category}
 //               </span>
 //               <h1 id="product-title" data-hero className="mb-space-xs text-display tracking-tight text-on-surface"><ProductName name={name} trademark={product.trademark} /></h1>
-//               <p data-hero className="mb-space-md text-headline-sm font-semibold text-black"><Emphasis text={subtitle} /></p>
+//               <p data-hero className="mb-space-md text-headline-sm font-semibold text-purple-plum"><Emphasis text={subtitle} /></p>
 //               <p data-hero className="mb-space-md text-body-lg text-on-surface-variant">{detail.intro}</p>
 //               <p data-hero className="mb-space-lg flex items-center gap-space-xs text-label-md text-on-surface-variant">
 //                 <Bird aria-hidden="true" size={16} className="shrink-0 text-primary" /> {audience}
@@ -337,12 +337,12 @@ export default function ProductDetailPage({ slug }) {
 
   return (
     <div ref={scope}>
-      <section className="w-full bg-surface-container-lowest" aria-labelledby="product-title">
+      <section className="w-full bg-white" aria-labelledby="product-title">
         <div className="container-page py-space-lg lg:py-10">
           <nav aria-label="Product navigation" className="mb-space-lg flex items-center justify-between gap-4">
             <Link
               to={ROUTES.products}
-              className="group inline-flex min-h-11 items-center gap-2 rounded-full border border-outline-variant bg-white px-4 py-2 text-label-md font-semibold text-plum-dark shadow-sm transition-all duration-300 hover:-translate-x-1 hover:border-primary/40 hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+              className="group inline-flex min-h-11 items-center gap-2 rounded-full border border-border-subtle bg-white px-4 py-2 text-label-md font-semibold text-purple-plum shadow-sm transition-all duration-300 hover:-translate-x-1 hover:border-purple-violet/40 hover:bg-purple-tint active:bg-border-subtle focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-violet"
               aria-label="Back to all products"
             >
               <ArrowLeft aria-hidden="true" size={17} />
@@ -352,9 +352,9 @@ export default function ProductDetailPage({ slug }) {
               <Link
                 to={nextProduct.path}
                 rel="next"
-                className="group inline-flex min-h-11 items-center gap-2 rounded-full border border-outline-variant bg-white px-4 py-2 text-label-md font-semibold text-plum-dark shadow-sm transition-all duration-300 hover:translate-x-1 hover:border-primary/40 hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                className="group inline-flex min-h-11 items-center gap-2 rounded-full border border-border-subtle bg-white px-4 py-2 text-label-md font-semibold text-purple-plum shadow-sm transition-all duration-300 hover:translate-x-1 hover:border-purple-violet/40 hover:bg-purple-tint active:bg-border-subtle focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-violet"
               >
-                <span className="hidden text-on-surface-variant sm:inline">{nextProduct.name} ·</span>
+                <span className="hidden text-text-muted sm:inline">{nextProduct.name} ·</span>
                 <span>Next</span>
                 <ArrowRight aria-hidden="true" size={17} />
               </Link>
@@ -362,22 +362,22 @@ export default function ProductDetailPage({ slug }) {
           </nav>
           <div className="grid grid-cols-1 items-center gap-space-xl lg:grid-cols-12">
             <div className="min-w-0 lg:col-span-6 mt-[-10px]">
-              <span data-hero className="mb-space-md inline-block rounded-pill border border-primary-container bg-surface-container px-3 py-1 text-label-sm font-semibold text-plum-dark">
+              <span data-hero className="mb-space-md inline-block rounded-pill border border-border-subtle bg-purple-tint px-3 py-1 text-label-sm font-semibold text-purple-violet">
                 {category}
               </span>
-              <h1 id="product-title" data-hero className="mb-space-xs text-display tracking-tight text-on-surface"><ProductName name={name} trademark={product.trademark} /></h1>
-              <p data-hero className="mb-space-md text-headline-sm font-semibold text-black"><Emphasis text={subtitle} /></p>
-              <p data-hero className="mb-space-md text-body-lg text-on-surface-variant">{detail.intro}</p>
-              <p data-hero className="mb-space-lg flex items-center gap-space-xs text-label-md text-on-surface-variant">
-                <Bird aria-hidden="true" size={16} className="shrink-0 text-primary" /> {audience}
+              <h1 id="product-title" data-hero className="mb-space-xs text-display tracking-tight text-purple-plum"><ProductName name={name} trademark={product.trademark} /></h1>
+              <p data-hero className="mb-space-md text-headline-sm font-semibold text-purple-plum"><Emphasis text={subtitle} /></p>
+              <p data-hero className="mb-space-md text-body-lg text-text-body">{detail.intro}</p>
+              <p data-hero className="mb-space-lg flex items-center gap-space-xs text-label-md text-text-muted">
+                <Bird aria-hidden="true" size={16} className="shrink-0 text-purple-violet" /> {audience}
               </p>
               <div data-hero className="flex flex-col gap-space-sm sm:flex-row sm:flex-wrap">
-                <Button href={ROUTES.contact} icon={cta.icon} variant="tonal" iconClassName="text-primary">{cta.label}</Button>
-                <Button href={whatsapp} variant="outline" icon={MessageCircle} iconClassName="text-plum-medium">WhatsApp Query</Button>
+                <Button href={ROUTES.contact} icon={cta.icon} variant="outline" iconClassName="text-purple">{cta.label}</Button>
+                <Button href={whatsapp} variant="primary" icon={MessageCircle}>WhatsApp Query</Button>
               </div>
             </div>
             <div data-hero className="min-w-0 lg:col-span-6">
-              <div className="overflow-hidden rounded-2xl border border-outline-variant bg-surface-container-low shadow-xl">
+              <div className="overflow-hidden rounded-2xl border border-border-subtle bg-alabaster shadow-xl">
                 <img src={image} alt={imageAlt} width="1200" height="896" fetchPriority="high" decoding="async" className="aspect-[4/3] size-full object-cover" />
               </div>
             </div>
@@ -388,24 +388,24 @@ export default function ProductDetailPage({ slug }) {
       <section className="section-y w-full bg-white" aria-labelledby="overview-title">
         <div className="container-page grid grid-cols-1 items-start gap-space-xl lg:grid-cols-12">
           <div className={`${clinicalCases.length > 0 ? 'lg:col-span-6' : 'lg:col-span-12'} min-w-0`}>
-            <h2 id="overview-title" data-reveal className="mb-space-sm text-headline-lg text-on-surface">Product Overview</h2>
-            <p data-reveal className="mb-space-lg text-body-lg text-on-surface-variant"><Emphasis text={description} /></p>
-            <h3 data-reveal className="mb-space-sm text-title font-bold text-plum-dark">Positioned for</h3>
+            <h2 id="overview-title" data-reveal className="mb-space-sm text-headline-lg text-purple-plum">Product Overview</h2>
+            <p data-reveal className="mb-space-lg text-body-lg text-text-body"><Emphasis text={description} /></p>
+            <h3 data-reveal className="mb-space-sm text-title font-bold text-purple-plum">Positioned for</h3>
             <ul className="mb-space-lg space-y-space-xs">
               {bullets.map((b) => (
-                <li key={b} data-reveal className="flex items-start gap-space-xs text-body-md text-on-surface">
-                  <CircleCheck aria-hidden="true" size={18} className="mt-0.5 shrink-0 text-primary" />
+                <li key={b} data-reveal className="flex items-start gap-space-xs text-body-md text-purple-plum">
+                  <CircleCheck aria-hidden="true" size={18} className="mt-0.5 shrink-0 text-purple-violet" />
                   <span><Emphasis text={b} /></span>
                 </li>
               ))}
             </ul>
-            <div data-reveal className="mb-space-lg rounded-lg border border-outline-variant/60 bg-surface-container-low p-space-md text-body-sm text-on-surface-variant">
-              <strong className="text-on-surface">{callout.label}</strong> {callout.text}
+            <div data-reveal className="mb-space-lg rounded-lg border border-border-subtle bg-alabaster p-space-md text-body-sm text-text-body">
+              <strong className="text-purple-plum">{callout.label}</strong> {callout.text}
             </div>
 
-            <aside data-reveal className="rounded-2xl border border-primary-container/30 bg-surface-container-lowest p-space-lg shadow-sm" aria-label="Product specification summary">
-              <h2 className="mb-space-md text-headline-sm text-on-surface">At a Glance</h2>
-              <dl className="divide-y divide-outline-variant/60 text-body-sm">
+            <aside data-reveal className="rounded-2xl border border-border-subtle bg-white p-space-lg shadow-sm" aria-label="Product specification summary">
+              <h2 className="mb-space-md text-headline-sm text-purple-plum">At a Glance</h2>
+              <dl className="divide-y divide-border-subtle text-body-sm">
                 {[
                   ['Brand', 'ZenAvian Healthcare'],
                   ['Category', category],
@@ -415,12 +415,12 @@ export default function ProductDetailPage({ slug }) {
                   ['Dosage & withdrawal period', 'As stated on the approved product label'],
                 ].map(([k, v]) => (
                   <div key={k} className="grid grid-cols-[8rem_1fr] gap-space-sm py-space-sm">
-                    <dt className="font-semibold text-on-surface">{k}</dt>
-                    <dd className="text-on-surface-variant">{v}</dd>
+                    <dt className="font-semibold text-purple-plum">{k}</dt>
+                    <dd className="text-text-body">{v}</dd>
                   </div>
                 ))}
               </dl>
-              <p className="mt-space-md text-label-sm text-on-surface-variant">
+              <p className="mt-space-md text-label-sm text-text-muted">
                 Use only under professional avian healthcare guidance. For the full specification, contact our team.
               </p>
             </aside>
@@ -429,13 +429,13 @@ export default function ProductDetailPage({ slug }) {
           {clinicalCases.length > 0 && (
             <section className="min-w-0 lg:col-span-6" aria-labelledby="pathology-title">
               <div data-reveal className="mb-space-md">
-                <span className="mb-1 inline-block text-label-sm font-semibold uppercase tracking-wider text-primary">
+                <span className="mb-1 inline-block text-label-sm font-semibold uppercase tracking-wider text-purple-violet">
                   Veterinary Field Reference
                 </span>
-                <h2 id="pathology-title" className="text-headline-md text-on-surface">
+                <h2 id="pathology-title" className="text-headline-md text-purple-plum">
                   Targeted Clinical Lesions &amp; Post-Mortem Findings
                 </h2>
-                <p className="mt-1 text-body-md text-on-surface-variant">
+                <p className="mt-1 text-body-md text-text-body">
                   Field necropsy observations indicating conditions where {name} is positioned under veterinary supervision.
                 </p>
               </div>
@@ -443,13 +443,13 @@ export default function ProductDetailPage({ slug }) {
               {(() => {
                 const selectedCase = clinicalCases[activeClinicalIndex] ?? clinicalCases[0]
                 return (
-                  <div data-reveal className="overflow-hidden rounded-2xl border border-outline-variant bg-white shadow-md">
-                    <div className="relative flex items-center gap-2 bg-surface-container-low p-2 sm:gap-3 sm:p-3">
+                  <div data-reveal className="overflow-hidden rounded-2xl border border-border-subtle bg-white shadow-md">
+                    <div className="relative flex items-center gap-2 bg-alabaster p-2 sm:gap-3 sm:p-3">
                       <button
                         type="button"
                         onClick={() => setActiveClinicalIndex((index) => (index - 1 + clinicalCases.length) % clinicalCases.length)}
                         aria-label="Previous clinical image"
-                        className="z-10 flex size-10 shrink-0 items-center justify-center rounded-full border border-outline-variant bg-white text-plum-dark shadow-sm transition hover:border-primary/50 hover:bg-surface-container focus-visible:outline-2 focus-visible:outline-primary"
+                        className="z-10 flex size-10 shrink-0 items-center justify-center rounded-full border border-border-subtle bg-white text-purple-plum shadow-sm transition hover:border-purple-violet/50 hover:bg-purple-tint active:bg-border-subtle focus-visible:outline-2 focus-visible:outline-purple-violet"
                       >
                         <ArrowLeft size={18} aria-hidden="true" />
                       </button>
@@ -457,7 +457,7 @@ export default function ProductDetailPage({ slug }) {
                         type="button"
                         onClick={() => setActiveCase(selectedCase)}
                         aria-label={`Zoom and view details for ${selectedCase.title}`}
-                        className="group relative min-w-0 flex-1 overflow-hidden rounded-xl bg-surface-container text-left focus-visible:outline-2 focus-visible:outline-primary"
+                        className="group relative min-w-0 flex-1 overflow-hidden rounded-xl bg-purple-tint text-left focus-visible:outline-2 focus-visible:outline-purple-violet"
                       >
                         <img
                           src={selectedCase.image}
@@ -469,11 +469,11 @@ export default function ProductDetailPage({ slug }) {
                           }`}
                         />
                         {!showSensitive && (
-                          <span className="absolute inset-0 flex items-center justify-center bg-plum-dark/35 p-4 text-center text-label-sm font-semibold text-white">
+                          <span className="absolute inset-0 flex items-center justify-center bg-purple-plum/35 p-4 text-center text-label-sm font-semibold text-white">
                             <Eye size={16} className="mr-2" /> Post-Mortem Image • Click to Reveal
                           </span>
                         )}
-                        <span className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-white/95 px-3 py-1.5 text-label-sm font-semibold text-plum-dark opacity-0 shadow-sm transition-opacity group-hover:opacity-100">
+                        <span className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-white/95 px-3 py-1.5 text-label-sm font-semibold text-purple-plum opacity-0 shadow-sm transition-opacity group-hover:opacity-100">
                           <ZoomIn size={14} aria-hidden="true" /> Inspect
                         </span>
                       </button>
@@ -481,23 +481,23 @@ export default function ProductDetailPage({ slug }) {
                         type="button"
                         onClick={() => setActiveClinicalIndex((index) => (index + 1) % clinicalCases.length)}
                         aria-label="Next clinical image"
-                        className="z-10 flex size-10 shrink-0 items-center justify-center rounded-full border border-outline-variant bg-white text-plum-dark shadow-sm transition hover:border-primary/50 hover:bg-surface-container focus-visible:outline-2 focus-visible:outline-primary"
+                        className="z-10 flex size-10 shrink-0 items-center justify-center rounded-full border border-border-subtle bg-white text-purple-plum shadow-sm transition hover:border-purple-violet/50 hover:bg-purple-tint active:bg-border-subtle focus-visible:outline-2 focus-visible:outline-purple-violet"
                       >
                         <ArrowRight size={18} aria-hidden="true" />
                       </button>
                     </div>
                     <div className="p-space-md sm:p-space-lg">
-                      <span className="text-label-sm font-semibold text-primary">{selectedCase.condition}</span>
-                      <h3 className="mt-0.5 text-title font-bold text-on-surface">{selectedCase.title}</h3>
-                      <p className="mt-1 text-body-sm leading-relaxed text-on-surface-variant">{selectedCase.caption}</p>
+                      <span className="text-label-sm font-semibold text-purple-violet">{selectedCase.condition}</span>
+                      <h3 className="mt-0.5 text-title font-bold text-purple-plum">{selectedCase.title}</h3>
+                      <p className="mt-1 text-body-sm leading-relaxed text-text-body">{selectedCase.caption}</p>
                       <div className="mt-3 flex items-center justify-between gap-3">
-                        <span className="text-label-sm text-on-surface-variant">
+                        <span className="text-label-sm text-text-muted">
                           Image {activeClinicalIndex + 1} of {clinicalCases.length}
                         </span>
                         <button
                           type="button"
                           onClick={() => setActiveCase(selectedCase)}
-                          className="inline-flex items-center gap-1.5 text-label-md font-semibold text-plum-dark transition-colors hover:text-primary"
+                          className="inline-flex items-center gap-1.5 text-label-md font-semibold text-purple-plum transition-colors hover:text-purple-violet active:text-purple-plum"
                         >
                           <ZoomIn size={15} aria-hidden="true" /> View image &amp; details
                         </button>
@@ -511,20 +511,20 @@ export default function ProductDetailPage({ slug }) {
         </div>
       </section>
 
-      <section className="section-y w-full bg-surface-container-lowest" aria-labelledby="more-title">
+      <section className="section-y w-full bg-white" aria-labelledby="more-title">
         <div className="container-page">
-          <h2 id="more-title" data-reveal className="mb-space-lg text-headline-md text-on-surface">Other ZenAvian Products</h2>
+          <h2 id="more-title" data-reveal className="mb-space-lg text-headline-md text-purple-plum">Other ZenAvian Products</h2>
           <ul className="grid grid-cols-1 gap-space-md sm:grid-cols-3">
             {others.map((p) => (
               <li key={p.id} data-reveal className="h-full">
                 <Link
                   to={p.path}
-                  className="group flex h-full flex-col rounded-2xl border border-outline-variant bg-white p-space-md shadow-sm transition-all duration-300 ease-out hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/10"
+                  className="group flex h-full flex-col rounded-2xl border border-border-subtle bg-white p-space-md shadow-sm transition-all duration-300 ease-out hover:-translate-y-1 hover:border-purple-violet/40 hover:shadow-lg hover:shadow-purple-violet/10"
                 >
-                  <span className="text-label-sm font-semibold text-primary">{p.category}</span>
-                  <span className="text-title font-bold text-on-surface transition-colors duration-200 group-hover:text-primary"><ProductName name={p.name} trademark={p.trademark} /></span>
-                  <span className="mb-space-sm text-body-sm text-on-surface-variant">{p.subtitle}</span>
-                  <span className="mt-auto inline-flex items-center gap-1 text-label-md font-semibold text-plum-dark transition-colors duration-200 group-hover:text-primary">
+                  <span className="text-label-sm font-semibold text-purple-violet">{p.category}</span>
+                  <span className="text-title font-bold text-purple-plum transition-colors duration-200 group-hover:text-purple-violet"><ProductName name={p.name} trademark={p.trademark} /></span>
+                  <span className="mb-space-sm text-body-sm text-text-body">{p.subtitle}</span>
+                  <span className="mt-auto inline-flex items-center gap-1 text-label-md font-semibold text-purple-plum transition-colors duration-200 group-hover:text-purple-violet">
                     <span>View details</span>
                     <ArrowRight aria-hidden="true" size={14} className="transition-transform duration-300 ease-out group-hover:translate-x-1" />
                   </span>
@@ -539,8 +539,8 @@ export default function ProductDetailPage({ slug }) {
         title={`Interested in ${name}?`}
         text="Request technical information, discuss bulk supply, or become a distribution partner."
         actions={[
-          { label: 'Distributor Enquiry', href: ROUTES.distributor, icon: ArrowRight, iconPosition: 'right', iconClassName: 'text-primary' },
-          { label: 'All Products', href: ROUTES.products, iconClassName: 'text-primary' },
+          { label: 'Distributor Enquiry', href: ROUTES.distributor, icon: ArrowRight, iconPosition: 'right' },
+          { label: 'All Products', href: ROUTES.products },
         ]}
       />
 
@@ -551,23 +551,23 @@ export default function ProductDetailPage({ slug }) {
           aria-modal="true"
           aria-labelledby="lightbox-title"
           onClick={() => setActiveCase(null)}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-on-background/80 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-purple-darkest/80 p-4 backdrop-blur-sm"
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative max-h-[90vh] w-full max-w-5xl overflow-y-auto rounded-2xl border border-outline-variant bg-white shadow-2xl"
+            className="relative max-h-[90vh] w-full max-w-5xl overflow-y-auto rounded-2xl border border-border-subtle bg-white shadow-2xl"
           >
             <button
               type="button"
               onClick={() => setActiveCase(null)}
               aria-label="Close clinical photo view"
-              className="absolute right-3 top-3 z-10 flex size-10 items-center justify-center rounded-pill border border-outline-variant bg-white/95 text-on-surface shadow-sm transition-colors hover:bg-surface-container"
+              className="absolute right-3 top-3 z-10 flex size-10 items-center justify-center rounded-pill border border-border-subtle bg-white/95 text-purple-plum shadow-sm transition-colors hover:bg-purple-tint active:bg-border-subtle focus-visible:outline-purple-violet"
             >
               <X aria-hidden="true" size={18} />
             </button>
 
             <div className="grid grid-cols-1 md:grid-cols-[1.15fr_0.85fr]">
-              <div className="flex max-h-[75vh] items-center justify-center overflow-hidden bg-surface-container-highest p-2 sm:p-4">
+              <div className="flex max-h-[75vh] items-center justify-center overflow-hidden bg-alabaster p-2 sm:p-4">
                 <img
                   src={activeCase.image}
                   alt={activeCase.title}
@@ -576,9 +576,9 @@ export default function ProductDetailPage({ slug }) {
               </div>
 
               <div className="self-center p-space-md sm:p-space-lg">
-              <span className="text-label-sm font-semibold text-primary">{activeCase.condition}</span>
-              <h3 id="lightbox-title" className="mt-0.5 text-headline-sm text-on-surface">{activeCase.title}</h3>
-                <p className="mt-1 text-body-md text-on-surface-variant">{activeCase.caption}</p>
+              <span className="text-label-sm font-semibold text-purple-violet">{activeCase.condition}</span>
+              <h3 id="lightbox-title" className="mt-0.5 text-headline-sm text-purple-plum">{activeCase.title}</h3>
+                <p className="mt-1 text-body-md text-text-body">{activeCase.caption}</p>
               </div>
             </div>
           </div>

@@ -119,11 +119,11 @@ import Logo from '../common/Logo'
 function LinkColumn({ title, links }) {
   return (
     <div>
-      <h2 className="mb-space-md text-label-md font-bold uppercase tracking-wider text-black">{title}</h2>
-      <ul className="space-y-space-sm text-body-sm text-black">
+      <h2 className="mb-space-md text-label-md font-bold uppercase tracking-wider text-white">{title}</h2>
+      <ul className="space-y-space-sm text-body-sm text-footer-link">
         {links.map((l) => (
           <li key={l.label}>
-            <Link to={l.to} className="inline-block py-1.5 transition-colors hover:text-primary">
+            <Link to={l.to} className="inline-block py-1.5 transition-colors hover:text-purple-lilac">
               {l.label}
             </Link>
           </li>
@@ -135,15 +135,14 @@ function LinkColumn({ title, links }) {
 
 export default function Footer() {
   return (
-    <footer className="w-full border-t border-outline-variant/40 bg-surface-container text-black">
+    <footer className="w-full border-t border-purple-glow bg-purple-darkest text-text-light">
       <div className="container-page py-space-xl">
         <div className="mb-space-xl grid grid-cols-1 gap-space-lg sm:grid-cols-2 lg:grid-cols-5">
           <div className="sm:col-span-2 lg:pr-space-lg">
             <div className="mb-space-md">
-              {/* Default light-bg logo use karein kyunki footer ab light hai */}
-              <Logo />
+              <Logo variant="footer" />
             </div>
-            <p className="max-w-sm text-body-md text-black">
+            <p className="max-w-sm text-body-md text-footer-link">
               {branding.tagline} Delivering clinical-grade poultry veterinary
               pharmaceuticals, bio-security formulations, and nutritional excellence across commercial flocks.
             </p>
@@ -153,23 +152,23 @@ export default function Footer() {
           <LinkColumn title="Company" links={footerCompanyLinks} />
 
           <div className="sm:col-span-2 lg:col-span-1">
-            <h2 className="mb-space-md text-label-md font-bold uppercase tracking-wider text-black">
+            <h2 className="mb-space-md text-label-md font-bold uppercase tracking-wider text-white">
               Corporate Desk
             </h2>
-            <div className="space-y-space-sm text-body-sm text-black">
+            <div className="space-y-space-sm text-body-sm text-footer-link">
               <div className="flex items-start gap-space-xs">
-                <MapPin aria-hidden="true" size={16} className="mt-0.5 shrink-0 text-black" />
+                <MapPin aria-hidden="true" size={16} className="mt-0.5 shrink-0 text-purple-lilac" />
                 <span>Poultry Corridor Hub — {locations.map((l) => l.city).join(' & ')}, India</span>
               </div>
               <div className="flex items-start gap-space-xs">
-                <Mail aria-hidden="true" size={16} className="mt-0.5 shrink-0 text-black" />
-                <a href={`mailto:${EMAIL}`} className="min-w-0 break-all py-1 transition-colors hover:text-black">
+                <Mail aria-hidden="true" size={16} className="mt-0.5 shrink-0 text-purple-lilac" />
+                <a href={`mailto:${EMAIL}`} className="min-w-0 break-all py-1 transition-colors hover:text-purple-lilac">
                   {EMAIL}
                 </a>
               </div>
               <div className="flex items-center gap-space-xs">
-                <Phone aria-hidden="true" size={16} className="shrink-0 text-black" />
-                <a href={`tel:${PHONE_PRIMARY_TEL}`} className="inline-block py-1 transition-colors hover:text-primary">
+                <Phone aria-hidden="true" size={16} className="shrink-0 text-purple-lilac" />
+                <a href={`tel:${PHONE_PRIMARY_TEL}`} className="inline-block py-1 transition-colors hover:text-purple-lilac">
                   {WHATSAPP_DISPLAY}
                 </a>
               </div>
@@ -178,7 +177,7 @@ export default function Footer() {
                   href={buildWhatsAppUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-space-xs py-2 text-label-sm font-semibold text-black transition-colors hover:text-plum-deep"
+                  className="inline-flex items-center gap-space-xs py-2 text-label-sm font-semibold text-footer-link transition-colors hover:text-purple-lilac"
                 >
                   <MessageCircle aria-hidden="true" size={16} />
                   <span>WhatsApp Business Channel</span>
@@ -200,13 +199,13 @@ export default function Footer() {
           </div>
         </div> */}
 
-        <div className="flex flex-col items-center justify-between gap-2 border-t border-gray-400 pt-space-md text-center text-label-sm text-on-surface-variant sm:flex-row sm:text-left">
+        <div className="flex flex-col items-center justify-between gap-2 border-t border-purple-glow pt-space-md text-center text-label-sm text-footer-muted sm:flex-row sm:text-left">
           <p>© 2026 ZenAvian Healthcare. All rights reserved.</p>
           <a
             href="https://www.daktechno.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-semibold text-on-surface-variant transition-colors hover:text-plum-deep"
+            className="font-semibold text-footer-link transition-colors hover:text-purple-lilac"
           >
             Developed by D A K Technologies
           </a>

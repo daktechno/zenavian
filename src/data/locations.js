@@ -14,12 +14,12 @@
  * (restrict that key by HTTP referrer in Google Cloud). Without a key a keyless city-level embed is used.
  */
 export const locations = [
-  {
-    id: 'hyderabad',
-    city: 'Hyderabad',
+   {
+    id: 'nagpur',
+    city: 'Nagpur',
     region: 'Telangana',
     country: 'India',
-    label: 'Hyderabad',
+    label: 'Nagpur',
     role: 'Poultry Corridor Hub',
     description: 'Poultry healthcare enquiries and distribution coordination for the Hyderabad region.',
     addressLines: [],
@@ -29,21 +29,36 @@ export const locations = [
     embedUrl: null,
     verified: false,
   },
-  {
-    id: 'bengaluru',
-    city: 'Bengaluru',
-    region: 'Karnataka',
-    country: 'India',
-    label: 'Bengaluru',
-    role: 'Poultry Corridor Hub',
-    description: 'Poultry healthcare enquiries and distribution coordination for the Bengaluru region.',
-    addressLines: [],
-    postal: null,
-    coordinates: null,
-    mapsUrl: null,
-    embedUrl: null,
-    verified: false,
-  },
+  // {
+  //   id: 'hyderabad',
+  //   city: 'Hyderabad',
+  //   region: 'Telangana',
+  //   country: 'India',
+  //   label: 'Hyderabad',
+  //   role: 'Poultry Corridor Hub',
+  //   description: 'Poultry healthcare enquiries and distribution coordination for the Hyderabad region.',
+  //   addressLines: [],
+  //   postal: null,
+  //   coordinates: null,
+  //   mapsUrl: null,
+  //   embedUrl: null,
+  //   verified: false,
+  // },
+  // {
+  //   id: 'bengaluru',
+  //   city: 'Bengaluru',
+  //   region: 'Karnataka',
+  //   country: 'India',
+  //   label: 'Bengaluru',
+  //   role: 'Poultry Corridor Hub',
+  //   description: 'Poultry healthcare enquiries and distribution coordination for the Bengaluru region.',
+  //   addressLines: [],
+  //   postal: null,
+  //   coordinates: null,
+  //   mapsUrl: null,
+  //   embedUrl: null,
+  //   verified: false,
+  // },
 ]
 
 export const mapConfig = {

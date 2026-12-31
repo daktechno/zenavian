@@ -24,19 +24,19 @@ export const contactInfo = {
 export const distributorBenefits = [
   {
     icon: BadgeCheck,
-    tone: 'text-primary',
+    tone: 'text-purple-violet',
     title: 'Protected Regional Territories',
     text: 'Clear geographic allocation with dedicated distributor margins and contract compliance.',
   },
   {
     icon: Truck,
-    tone: 'text-secondary',
+    tone: 'text-green-emerald',
     title: 'Robust Supply Chain Logistics',
     text: 'Cold-chain and temperature-monitored dispatches direct from central pharmaceutical depots.',
   },
   {
     icon: Headset,
-    tone: 'text-primary',
+    tone: 'text-purple-violet',
     title: 'Avian Veterinary Field Support',
     text: 'Technical farm seminars, diagnostic post-mortem kits, and flock consultation assistance.',
   },

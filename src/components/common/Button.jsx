@@ -1,8 +1,11 @@
 import { Link } from 'react-router-dom'
 const VARIANTS = {
   primary: 'btn-primary',
+  mint: 'btn-mint',
+  hero: 'btn-hero',
   tonal: 'btn-tonal',
   outline: 'btn-outline',
+  health: 'btn-health',
 }
 
 /**

@@ -9,8 +9,8 @@ export default function Logo({ variant = 'header' }) {
     <img src={logo.src} alt={logo.alt} width={logo.width} height={logo.height} style={{ height: `${logo.height}px` }} className="w-auto object-contain" />
   ) : (
     <span className="flex flex-col leading-tight">
-      <span className={`text-title font-bold tracking-tight ${footer ? 'text-white' : 'text-plum-dark'}`}>{branding.shortName}</span>
-      <span className={`text-[10px] font-semibold uppercase tracking-wider ${footer ? 'text-primary-container' : 'text-primary'}`}>
+      <span className={`text-title font-bold tracking-tight ${footer ? 'text-white' : 'text-purple-plum'}`}>{branding.shortName}</span>
+      <span className={`text-[10px] font-semibold uppercase tracking-wider ${footer ? 'text-purple-lilac' : 'text-purple-violet'}`}>
         {branding.descriptor}
       </span>
     </span>

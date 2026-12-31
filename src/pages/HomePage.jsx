@@ -12,10 +12,10 @@ import { useScrollReveal } from '../hooks/useGSAPAnimations'
 import { WHATSAPP_MESSAGES, buildWhatsAppUrl } from '../utils/constants'
 
 const stats = [
-  { value: '100%', label: 'Lab Tested', tone: 'text-primary' },
-  { value: 'GMP', label: 'Compliant Facilities', tone: 'text-secondary' },
-  { value: '24/7', label: 'Veterinary Desk', tone: 'text-plum-dark' },
-  { value: 'Tier-1', label: 'Global Partners', tone: 'text-primary' },
+  { value: '100%', label: 'Lab Tested', tone: 'text-green-mint' },
+  { value: 'GMP', label: 'Compliant Facilities', tone: 'text-green-mint' },
+  { value: '24/7', label: 'Veterinary Desk', tone: 'text-green-mint' },
+  { value: 'Tier-1', label: 'Global Partners', tone: 'text-green-mint' },
 ]
 
 const reasons = [
@@ -28,7 +28,7 @@ function WhyChoose() {
   const scope = useRef(null)
   useScrollReveal(scope)
   return (
-    <section ref={scope} className="section-y w-full bg-surface-container-lowest -mt-[3rem]" aria-labelledby="why-title">
+    <section ref={scope} className="section-y w-full bg-white -mt-[3rem]" aria-labelledby="why-title">
       <div className="container-page">
         <SectionHeading
           id="why-title"
@@ -36,12 +36,12 @@ function WhyChoose() {
           title="Why Choose ZenAvian Healthcare?"
           description="Better poultry health starts with quality products, scientific thinking, and a strong understanding of real farm challenges."
         />
-        <div className="mb-space-lg grid grid-cols-2 gap-space-sm sm:grid-cols-4 sm:gap-space-md">
+        <div className="mb-space-lg grid grid-cols-2 gap-space-sm rounded-2xl bg-purple-plum p-space-sm sm:grid-cols-4 sm:gap-space-md sm:p-space-md">
           {stats.map((s) => (
             <div key={s.label} data-reveal className="h-full">
-              <div className="h-full rounded-2xl border border-outline-variant bg-white p-space-md text-center shadow-sm transition-colors duration-300 hover:border-primary/40 hover:bg-surface-container-low">
+              <div className="h-full rounded-2xl border border-purple-glow bg-purple-plum p-space-md text-center">
                 <div className={`mb-0.5 text-headline-md font-bold ${s.tone}`}>{s.value}</div>
-                <div className="text-label-sm text-on-surface-variant">{s.label}</div>
+                <div className="text-label-sm text-text-light">{s.label}</div>
               </div>
             </div>
           ))}
@@ -49,17 +49,17 @@ function WhyChoose() {
         <div className="grid grid-cols-1 gap-space-md md:grid-cols-3 md:gap-space-lg">
           {reasons.map(({ icon: Icon, title, text, to, cta }) => (
             <div key={title} data-reveal className="h-full">
-              <div className="group flex h-full flex-col rounded-2xl border border-outline-variant bg-white p-space-lg shadow-sm transition-all duration-300 ease-out hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/10">
-                <div className="mb-space-md flex size-11 items-center justify-center rounded-xl border border-primary-container/40 bg-surface-container text-primary transition-colors duration-300 group-hover:border-primary group-hover:bg-primary group-hover:text-on-primary">
+              <div className="group flex h-full flex-col rounded-2xl border border-border-subtle bg-white p-space-lg shadow-sm transition-all duration-300 ease-out hover:-translate-y-1 hover:border-purple-violet/40 hover:shadow-lg hover:shadow-purple-violet/10">
+                <div className="mb-space-md flex size-11 items-center justify-center rounded-xl border border-border-subtle bg-purple-tint text-purple-violet transition-colors duration-300 group-hover:border-purple-violet group-hover:bg-purple-violet group-hover:text-white">
                   <Icon aria-hidden="true" size={22} />
                 </div>
-                <h3 className="mb-space-xs text-title font-bold text-on-surface transition-colors duration-200 group-hover:text-primary">
+                <h3 className="mb-space-xs text-title font-bold text-purple-plum transition-colors duration-200 group-hover:text-purple-violet">
                   {title}
                 </h3>
-                <p className="mb-space-md flex-1 text-body-md text-on-surface-variant">{text}</p>
+                <p className="mb-space-md flex-1 text-body-md text-text-body">{text}</p>
                 <Link
                   to={to}
-                  className="inline-flex min-h-11 items-center gap-1 text-label-md font-semibold text-plum-dark transition-colors duration-200 group-hover:text-primary"
+                  className="inline-flex min-h-11 items-center gap-1 text-label-md font-semibold text-purple-plum transition-colors duration-200 group-hover:text-purple-violet active:text-purple-plum"
                 >
                   <span>{cta}</span>
                   <ArrowRight
@@ -149,8 +149,8 @@ export default function HomePage() {
         title="Partner With ZenAvian Healthcare"
         text="Apply for distribution, request our catalogue, or talk to our team about poultry healthcare products."
         actions={[
-          { label: 'Distributor Enquiry', href: ROUTES.distributor, icon: ArrowRight, iconPosition: 'right', iconClassName: 'text-primary' },
-          { label: 'WhatsApp Our Team', href: buildWhatsAppUrl(WHATSAPP_MESSAGES.general), icon: MessageCircle, iconClassName: 'text-primary' },
+          { label: 'Distributor Enquiry', href: ROUTES.distributor, icon: ArrowRight, iconPosition: 'right' },
+          { label: 'WhatsApp Our Team', href: buildWhatsAppUrl(WHATSAPP_MESSAGES.general), icon: MessageCircle },
         ]}
       />
     </>

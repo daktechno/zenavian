@@ -18,8 +18,8 @@ export default function QualityPage() {
         title="Questions About Our Products?"
         text="Request technical documentation or speak with our team about batch documentation and supply."
         actions={[
-          { label: 'Contact Our Team', href: ROUTES.contact, icon: ArrowRight, iconPosition: 'right', variant: 'tonal', iconClassName: 'text-primary' },
-          { label: 'Explore Products', href: ROUTES.products, variant: 'outline', iconClassName: 'text-primary' },
+          { label: 'Contact Our Team', href: ROUTES.contact, icon: ArrowRight, iconPosition: 'right' },
+          { label: 'Explore Products', href: ROUTES.products },
         ]}
       />
     </>

@@ -8,7 +8,13 @@ export default function ScrollManager() {
   useEffect(() => {
     if (hash) {
       const t = setTimeout(() => {
-        const el = document.getElementById(decodeURIComponent(hash.slice(1)))
+        let id = hash.slice(1)
+        try {
+          id = decodeURIComponent(id)
+        } catch {
+          // malformed escape such as "#%": look up the raw text instead
+        }
+        const el = document.getElementById(id)
         if (el) {
           el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' })
         }

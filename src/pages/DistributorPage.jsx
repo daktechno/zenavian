@@ -18,8 +18,8 @@ export default function DistributorPage() {
         title="Prefer to Talk First?"
         text="Visit our contact page for phone, email and our Hyderabad and Bengaluru locations."
         actions={[
-          { label: 'Contact & Locations', href: ROUTES.contact, icon: ArrowRight, iconPosition: 'right', variant: 'tonal', iconClassName: 'text-primary' },
-          { label: 'View Products', href: ROUTES.products, variant: 'outline', iconClassName: 'text-primary' },
+          { label: 'Contact & Locations', href: ROUTES.contact, icon: ArrowRight, iconPosition: 'right', iconClassName: 'text-purple-plum' },
+          { label: 'View Products', href: ROUTES.products},
         ]}
       />
     </>

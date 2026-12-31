@@ -34,7 +34,7 @@ export const branding = {
   logoLight: { src: '/images/logo/white-logo.png', alt: 'ZenAvian Healthcare', width: 160, height: 80 },
   favicon: { svg: '/favicon.svg', png: null, appleTouch: null },
   ogImage: { path: '/images/hero/poultry-facility.webp', width: 1376, height: 768, alt: 'Modern biosecure commercial poultry house' },
-  themeColor: '#2D122D',
+  themeColor: '#160A21',
   /** Verified social profile URLs. Leave empty until the owner supplies real ones (they feed JSON-LD sameAs). */
   social: { linkedin: '', facebook: '', instagram: '', youtube: '', x: '' },
 }

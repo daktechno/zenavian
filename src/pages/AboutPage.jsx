@@ -20,8 +20,8 @@ export default function AboutPage() {
         title="See How We Work"
         text="Read about our quality approach or explore the poultry healthcare products we offer."
         actions={[
-          { label: 'Quality & Manufacturing', href: ROUTES.quality, icon: ArrowRight, iconPosition: 'right', variant: 'tonal', iconClassName: 'text-primary' },
-          { label: 'Explore Products', href: ROUTES.products, variant: 'outline', iconClassName: 'text-white', className: 'border-white/60 bg-transparent text-white hover:bg-white/10' },
+          { label: 'Quality & Manufacturing', href: ROUTES.quality, icon: ArrowRight, iconPosition: 'right',  iconClassName: 'text-purple-plum' },
+          { label: 'Explore Products', href: ROUTES.products },
         ]}
       />
     </>

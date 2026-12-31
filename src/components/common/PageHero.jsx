@@ -6,8 +6,8 @@ export default function PageHero({ eyebrow, title, accent, description, children
   const scope = useRef(null)
   useHeroEntrance(scope)
   return (
-    <section ref={scope} className="relative w-full overflow-hidden bg-surface-container-lowest">
-      <div className="pointer-events-none absolute -right-20 -top-20 size-96 rounded-pill bg-primary-container/20 blur-3xl" />
+    <section ref={scope} className="relative w-full overflow-hidden bg-white">
+      <div className="pointer-events-none absolute -right-20 -top-20 size-96 rounded-pill bg-purple-tint/60 blur-3xl" />
       <div className="container-page relative py-space-xl lg:py-24">
         <div className="grid grid-cols-1 items-end gap-space-xl lg:grid-cols-12">
           <div className={`min-w-0 ${aside ? 'lg:col-span-8' : 'lg:col-span-9'}`}>
@@ -16,16 +16,16 @@ export default function PageHero({ eyebrow, title, accent, description, children
                 {eyebrow}
               </span>
             )} */}
-            <h1 data-hero className="mb-space-md text-display tracking-tight text-on-surface [text-wrap:balance]">
+            <h1 data-hero className="mb-space-md text-display tracking-tight text-purple-plum [text-wrap:balance]">
               {title}
               {accent && (
                 <>
                   <br className="hidden sm:inline" />
-                  <span className="font-bold text-black"> {accent}</span>
+                  <span className="font-bold text-purple-violet"> {accent}</span>
                 </>
               )}
             </h1>
-            {description && <p data-hero className="max-w-2xl text-body-lg leading-relaxed text-on-surface-variant">{description}</p>}
+            {description && <p data-hero className="max-w-2xl text-body-lg leading-relaxed text-text-body">{description}</p>}
             {children && <div data-hero className="mt-space-lg flex flex-col gap-space-sm sm:flex-row sm:flex-wrap">{children}</div>}
           </div>
           {aside && <div data-hero className="min-w-0 lg:col-span-4">{aside}</div>}
